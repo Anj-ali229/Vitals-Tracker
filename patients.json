@@ -1,0 +1,97 @@
+[
+  {
+    "id": 1,
+    "name": "Elena Vance",
+    "birthYear": 1978,
+    "condition": "Hypertension",
+    "readings": [
+      {
+        "systolic": 145,
+        "diastolic": 92,
+        "heartRate": 78
+      },
+      {
+        "systolic": 138,
+        "diastolic": 88,
+        "heartRate": 74
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Marcus Sterling",
+    "birthYear": 1985,
+    "condition": "Healthy",
+    "readings": [
+      {
+        "systolic": 118,
+        "diastolic": 76,
+        "heartRate": 64
+      },
+      {
+        "systolic": 121,
+        "diastolic": 79,
+        "heartRate": 68
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Priya Nair",
+    "birthYear": 1964,
+    "condition": "Arrhythmia",
+    "readings": [
+      {
+        "systolic": 152,
+        "diastolic": 95,
+        "heartRate": 92
+      },
+      {
+        "systolic": 148,
+        "diastolic": 90,
+        "heartRate": 88
+      },
+      {
+        "systolic": 136,
+        "diastolic": 84,
+        "heartRate": 80
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Devon Brooks",
+    "birthYear": 1992,
+    "condition": "Asthma",
+    "readings": [
+      {
+        "systolic": 124,
+        "diastolic": 80,
+        "heartRate": 72
+      },
+      {
+        "systolic": 126,
+        "diastolic": 82,
+        "heartRate": 76
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Clara Chen",
+    "birthYear": 1971,
+    "condition": "Pre-hypertension",
+    "readings": [
+      {
+        "systolic": 139,
+        "diastolic": 87,
+        "heartRate": 70
+      },
+      {
+        "systolic": 140,
+        "diastolic": 89,
+        "heartRate": 72
+      }
+    ]
+  }
+]
